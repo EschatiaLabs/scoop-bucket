@@ -24,7 +24,9 @@ jobs:
           scoop --version
       - name: Add bucket
         shell: pwsh
-        run: scoop bucket add eschatialabs "$env:GITHUB_WORKSPACE"
+        run: |
+          $bucketUrl = "file:///$($env:GITHUB_WORKSPACE -replace '\\', '/')"
+          scoop bucket add eschatialabs $bucketUrl
       - name: Install
         shell: pwsh
         run: scoop install eschatialabs/localdive
