@@ -1,11 +1,11 @@
 {
-  "version": "0.2.0",
+  "version": "0.2.1",
   "description": "Local voice and computer-use assistant",
   "homepage": "https://localdive.mertkayacs.com",
   "license": "Apache-2.0",
   "depends": "main/uv",
-  "url": "https://github.com/EschatiaLabs/localdive/releases/download/v0.2.0/localdive-0.2.0-py3-none-any.whl",
-  "hash": "72bd2f5205756670784914310dd4bd14709ed18d9d7928ebbcdd0577842dab57",
+  "url": "https://github.com/EschatiaLabs/localdive/releases/download/v0.2.1/localdive-0.2.1-py3-none-any.whl",
+  "hash": "972743f862c63b8129a79b943028137981a7680719f0ff0400050502de5721ef",
   "pre_install": [
     "$launcher = @('$wheel = Join-Path $PSScriptRoot \"localdive-__VERSION__-py3-none-any.whl\"', '$wheelUri = [System.Uri]::new($wheel).AbsoluteUri', '& uv tool run --from \"localdive[all] @ $wheelUri\" localdive @args', 'exit $LASTEXITCODE') -join \"`r`n\"",
     "$launcher = $launcher.Replace('__VERSION__', $version)",
