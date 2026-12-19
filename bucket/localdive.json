@@ -1,11 +1,11 @@
 {
-  "version": "0.2.4",
+  "version": "0.2.5",
   "description": "#1 fully local, free and open source alternative to OpenAI Skydive",
   "homepage": "https://localdive.mertkayacs.com",
   "license": "Apache-2.0",
   "depends": "main/uv",
-  "url": "https://github.com/EschatiaLabs/localdive/releases/download/v0.2.4/localdive-0.2.4-py3-none-any.whl",
-  "hash": "2c53728191d5eac673a3ef2de22fef3cae717095a15f5d7f24da6ac81aae2f1b",
+  "url": "https://github.com/EschatiaLabs/localdive/releases/download/v0.2.5/localdive-0.2.5-py3-none-any.whl",
+  "hash": "3ed239ef14afcf4590550bc8cc012cf0168237aa7d2b42eff1ff1e9e540bd708",
   "pre_install": [
     "$launcher = @('$wheel = Join-Path $PSScriptRoot \"localdive-__VERSION__-py3-none-any.whl\"', '$wheelUri = [System.Uri]::new($wheel).AbsoluteUri', '& uv tool run --from \"localdive[all] @ $wheelUri\" localdive @args', 'exit $LASTEXITCODE') -join \"`r`n\"",
     "$launcher = $launcher.Replace('__VERSION__', $version)",
