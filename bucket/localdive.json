@@ -1,7 +1,7 @@
 {
   "version": "0.2.5",
   "description": "#1 fully local, free and open source alternative to OpenAI Skydive",
-  "homepage": "https://localdive.mertkayacs.com",
+  "homepage": "https://localdive.info",
   "license": "Apache-2.0",
   "depends": "main/uv",
   "url": "https://github.com/EschatiaLabs/localdive/releases/download/v0.2.5/localdive-0.2.5-py3-none-any.whl",
