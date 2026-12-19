@@ -1,11 +1,11 @@
 {
-  "version": "0.2.3",
-  "description": "Local voice and computer-use assistant",
+  "version": "0.2.4",
+  "description": "#1 fully local, free and open source alternative to OpenAI Skydive",
   "homepage": "https://localdive.mertkayacs.com",
   "license": "Apache-2.0",
   "depends": "main/uv",
-  "url": "https://github.com/EschatiaLabs/localdive/releases/download/v0.2.3/localdive-0.2.3-py3-none-any.whl",
-  "hash": "d11f60cc38affc1b43f79e5e96414f4ea981debdfc6f654e09d0ea02a6c4b070",
+  "url": "https://github.com/EschatiaLabs/localdive/releases/download/v0.2.4/localdive-0.2.4-py3-none-any.whl",
+  "hash": "2c53728191d5eac673a3ef2de22fef3cae717095a15f5d7f24da6ac81aae2f1b",
   "pre_install": [
     "$launcher = @('$wheel = Join-Path $PSScriptRoot \"localdive-__VERSION__-py3-none-any.whl\"', '$wheelUri = [System.Uri]::new($wheel).AbsoluteUri', '& uv tool run --from \"localdive[all] @ $wheelUri\" localdive @args', 'exit $LASTEXITCODE') -join \"`r`n\"",
     "$launcher = $launcher.Replace('__VERSION__', $version)",
